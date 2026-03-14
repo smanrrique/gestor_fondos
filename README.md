@@ -1,5 +1,7 @@
 # Gestion de Fondos
 
+<a href= "https://drive.google.com/file/d/1AlHJX4eHCDr9TQIOT2gB-dgg9lLbNZA6/view?usp=sharing">Documento pdf</a>
+
 ## Requisitos Previos
 
 - Flutter SDK ^3.10.8
