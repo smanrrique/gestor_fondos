@@ -103,10 +103,10 @@ test/
 
 | Use Case | Descripcion | Tests |
 |----------|-------------|-------|
-| **GetFondos** | Obtiene la lista de fondos disponibles | 3 tests |
-| **SuscribirFondo** | Suscribe al usuario a un fondo | 5 tests |
-| **CancelarFondo** | Cancela la suscripcion a un fondo | 4 tests |
-| **GetTransacciones** | Obtiene el historial de transacciones | 3 tests |
+| **GetFondos** | Obtiene la lista de fondos disponibles | 1 tests |
+| **SuscribirFondo** | Suscribe al usuario a un fondo | 3 tests |
+| **CancelarFondo** | Cancela la suscripcion a un fondo | 1 tests |
+| **GetTransacciones** | Obtiene el historial de transacciones | 2 tests |
 
 ### Ejecutar Tests
 
